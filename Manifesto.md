@@ -1,36 +1,36 @@
-# TBD Studios Manifesto
+# Super Sled Studios Manifesto
 
 ## Purpose
 
-TBD Studios aims to offer a collaborative game development experience for the Husky Game Dev (HGD) club at University of Washington Bothell. Through operating like a real game studio, we aim to give club members an opportunity to create a functioning game throughout the academic year, while remaining respectful of our university and extracurricular commitments.
+Super Sled Studios aims to offer a collaborative game development experience for the Husky Game Dev (HGD) club at University of Washington Bothell. Through operating like a real game studio, we aim to give club members an opportunity to create a functioning game throughout the academic year, while remaining respectful of our university and extracurricular commitments.
 
 ## Core Values
 
 ### Learning Experience
 
-TBD Studios is a learning experience for all involved club members. We do not expect everyone to already have game development experience and will gladly help anyone who is interested in the process.
+Super Sled Studios is a learning experience for all involved club members. We do not expect everyone to already have game development experience and will gladly help anyone who is interested in the process.
 
 ### Personal Life
 
 While we will ask for progress and work from studio members, it is imperative that we also prioritize our personal needs, including (but not limited to): University commitments, work schedules, additional extracurriculars, etc.
 
-## Ground Rules
+## Ground Rules and Expectations
 
 ### 1. Respect All Guidelines
 
-The TBD Studios project will come with guidelines for various processes in the game development process, such as writing quality code or checking art assets into the project. These guidelines will be hosted elsewhere on this wiki page.
+The Super Sled Studios game will come with guidelines for various game development processes, such as code quality or checking art assets into the project. These guidelines will be hosted elsewhere on the wiki page.
 
-In order to keep things smooth, we will ask that all TBD Studios members follow these guidelines as closely and accurately as possible. Failure to follow our guidelines will result in your work not being checked into the main project until your work is correctly following our processes.
+In order to keep things smooth, we ask that everyone follow these guidelines as closely and accurately as possible. Failure to follow our guidelines can result in delays, game errors, or general confusion amongst team members.
 
 ### 2. No AI
 
-Husky Game Dev believes that game development is inherently a human art. Therefore, we ask that all TBD Studios refrain from using generative Artificial Intelligence (AI) in any part of the game project, including (but not limited to) code and art assets.
+Husky Game Dev believes that game development is inherently a human art. Therefore, we will not allow generative Artificial Intelligence (Claude Code, ChatGPT, etc.) *anywhere* within the game project. Super Sled Studios is meant to be a true game development experience, so we expect all members to learn new skills and potentially step outside of their comfort zone. That is OK!
 
-This does *NOT* apply to older definitions of AI, such as enemy pathfinding or enemy intelligence.
+This rule does *NOT* apply to older definitions of "Artificial Intelligence", such as enemy path-finding or intelligence algorithms.
 
 ### 3. Attend Meetings
 
-TBD Studios will host various meetings, in-person and virtual, to check in with progress on the game. While attending *every* meeting is not required, we do politely ask that all TBD Studios members attend some of our meetings. Prolonged absence from TBD Studios meetings will be treated as a sign of disinterest and we may reach out about potentially backing out of the project.
+Super Sled Studios will host various meetings, in-person and virtual, to check in with progress on the game. While attending *every* meeting is not required, we do politely ask that all Super Sled Studios members attend meetings with some regularity. Prolonged absence from Super Sled Studios will be treated as a sign of disinterest and we may reach out about potentially backing out of the project.
 
 ## Decision Making
 
@@ -40,9 +40,9 @@ When disagreements or deadlocks are met, HGD club officers will handle the situa
 
 ok guys we arent like, time tracking or recording progress or anything 😭😭😭
 
-TBD Studios is fundamentally a collaborative project about learning and practicing game development in a real world scenario. As long as our studio members are learning and enjoying the game development process, TBD Studios is considered successful.
+Super Sled Studios is fundamentally a collaborative project about learning and practicing game development in a real world scenario. As long as our studio members are learning and enjoying the game development process, Super Sled Studios is considered successful.
 
-Of course, we do want to publish a game. The goal of the club is to successfully hit quarterly milestones that *roughly* match the following:
+Of course, we do want to publish a game. The goal of Super Sled Studios from the club's perspective is to successfully hit quarterly milestones towards the completion of our first game:
 - **Fall Quarter:** Design and sketch our game; make decisions on gameplay, theme, story, etc.
 - **Winter Quarter:** Prototype the game; a playable vertical slice that captures the "sauce" of the game.
 - **Spring Quarter:** Finalize, polish, and publish the game.
